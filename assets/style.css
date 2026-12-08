@@ -988,3 +988,17 @@ h2 { letter-spacing: -0.02em; }
   background-size: 700px 700px;
 }
 .hero-inner { padding-bottom: clamp(10rem, 22vw, 16rem); }
+
+/* Battery band */
+.battery { padding-block: 0; }
+.battery-band {
+  display: flex; gap: 1.25rem; align-items: flex-start;
+  padding: clamp(1.25rem, 3vw, 1.75rem) clamp(1.25rem, 3vw, 2rem);
+  border: 1px solid rgba(94, 200, 216, 0.22);
+  border-radius: var(--radius-lg);
+  background: linear-gradient(135deg, rgba(31, 68, 80, 0.35), rgba(14, 21, 29, 0.5));
+}
+.battery-band h2 { font-size: clamp(1.35rem, 3vw, 1.75rem); margin-bottom: 0.35em; }
+.battery-band p { margin: 0; color: var(--muted); max-width: 52rem; }
+.battery-icon { flex: none; width: 2.5rem; height: 2.5rem; margin-top: 0.15rem;
+  fill: none; stroke: var(--glacier); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
