@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Teravik: offline peaks, trails and GPX for hikers</title>
-  <meta name="description" content="Teravik is a hiking app that works without signal. Find peaks and trails offline, record hikes as GPX, make 3D flyover videos and hike together over Bluetooth.">
+  <title>Teravik: Hiking &amp; Peak Finder — trek without signal</title>
+  <meta name="description" content="Trek without signal: offline trail maps, GPS tracker, 3D flyover &amp; group treks.">
   <meta name="theme-color" content="#0B1016">
   <meta name="color-scheme" content="dark">
   <link rel="canonical" href="https://teravik.kiranbagul.com/">
@@ -14,19 +14,41 @@
 
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Teravik">
-  <meta property="og:title" content="Teravik: offline peaks, trails and GPX for hikers">
-  <meta property="og:description" content="Find peaks and trails with no signal, record each hike as GPX, and hike together with a group over Bluetooth.">
+  <meta property="og:title" content="Teravik: Hiking &amp; Peak Finder — trek without signal">
+  <meta property="og:description" content="Trek without signal: offline trail maps, GPS tracker, 3D flyover &amp; group treks.">
   <meta property="og:url" content="https://teravik.kiranbagul.com/">
   <meta property="og:image" content="https://teravik.kiranbagul.com/assets/feature-graphic-1024x500.png">
   <meta property="og:image:width" content="1024">
   <meta property="og:image:height" content="500">
-  <meta property="og:image:alt" content="Teravik: offline peaks, trails and GPX recording for hikers">
+  <meta property="og:image:alt" content="Teravik app artwork: a mountain at sunrise above layered ridges, beside two app screens">
 
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Teravik: offline peaks, trails and GPX for hikers">
-  <meta name="twitter:description" content="Find peaks and trails with no signal, record each hike as GPX, and hike together with a group over Bluetooth.">
+  <meta name="twitter:title" content="Teravik: Hiking &amp; Peak Finder — trek without signal">
+  <meta name="twitter:description" content="Trek without signal: offline trail maps, GPS tracker, 3D flyover &amp; group treks.">
   <meta name="twitter:image" content="https://teravik.kiranbagul.com/assets/feature-graphic-1024x500.png">
-  <meta name="twitter:image:alt" content="Teravik: offline peaks, trails and GPX recording for hikers">
+  <meta name="twitter:image:alt" content="Teravik app artwork: a mountain at sunrise above layered ridges, beside two app screens">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Teravik",
+    "description": "Trek without signal: offline trail maps, GPS tracker, 3D flyover & group treks.",
+    "url": "https://teravik.kiranbagul.com/",
+    "image": "https://teravik.kiranbagul.com/assets/feature-graphic-1024x500.png",
+    "operatingSystem": "ANDROID",
+    "applicationCategory": "TravelApplication",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Bluestreak Labs"
+    }
+  }
+  </script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -39,10 +61,11 @@
       </a>
       <nav class="nav" aria-label="Main">
         <ul>
-          <li><a href="#features">Features</a></li>
+          <li class="nav-features"><a href="#features">Features</a></li>
           <li><a href="/privacy/">Privacy</a></li>
         </ul>
       </nav>
+      <a class="btn btn-primary btn-sm" href="https://play.google.com/store/apps/details?id=com.bluestreaklabs.teravik">Join the beta</a>
     </div>
   </header>
 
@@ -50,67 +73,196 @@
     <section class="hero" aria-labelledby="hero-title">
       <div class="wrap hero-inner">
         <div class="hero-copy">
-          <p class="eyebrow">Offline hiking app</p>
-          <h1 id="hero-title">Teravik</h1>
-          <p class="tagline">Offline peaks, trails and GPX recording for hikers. Works without signal.</p>
-          <p class="lead">Teravik is a hiking app that works without signal. Download the map of the area you will walk, then find peaks, trails and your position without a data connection.</p>
+          <p class="pill">Hiking &amp; Peak Finder</p>
+          <h1 id="hero-title">Trek <span class="accent">without signal</span>.</h1>
+          <p class="lead">Teravik is an offline hiking and trekking app for the mountains. Download the map of the area you will walk, then find trails, name the peaks around you and record your trek, all without mobile signal.</p>
           <div class="cta">
-            <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.bluestreaklabs.teravik">Coming soon to Google Play</a>
-            <p class="cta-note">iPhone version in development</p>
+            <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.bluestreaklabs.teravik">Join the beta on Google Play</a>
+            <p class="cta-note">Free &middot; No account &middot; No ads &middot; iPhone version in development</p>
           </div>
         </div>
 
-        <figure class="hero-art">
-          <img src="/assets/feature-graphic-1024x500.png" alt="Teravik: a mountain at sunrise over layered ridges" width="1024" height="500">
+        <figure class="hero-visual">
+          <div class="phones">
+            <div class="phone phone--back">
+              <img src="/assets/screens/record.jpg" alt="Teravik recording screen with a live route over a satellite map, showing distance, ascent and elevation" width="720" height="1616" decoding="async">
+            </div>
+            <div class="phone phone--front">
+              <img src="/assets/screens/peaks.jpg" alt="Teravik peak finder showing summit names with heights and distances along the skyline" width="720" height="1616" decoding="async" fetchpriority="high">
+            </div>
+          </div>
         </figure>
+      </div>
+
+      <svg class="ridges" viewBox="0 0 1440 240" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false">
+        <path class="ridge ridge--back" d="M0 130 L90 96 L170 120 L260 60 L340 104 L420 36 L520 110 L600 78 L700 128 L790 70 L880 118 L960 50 L1060 112 L1150 74 L1250 124 L1340 88 L1440 118 V240 H0 Z"/>
+        <path class="ridge ridge--front" d="M0 190 L110 150 L200 176 L300 118 L390 168 L480 136 L580 186 L680 126 L780 176 L870 144 L980 190 L1080 132 L1180 178 L1280 150 L1380 182 L1440 166 V240 H0 Z"/>
+      </svg>
+    </section>
+
+    <section class="built-for" aria-label="Built for">
+      <div class="wrap built-for-inner">
+        <p class="built-for-label">Built for</p>
+        <ul class="built-for-list">
+          <li>Himalayan treks</li>
+          <li>Sahyadri forts</li>
+          <li>Alpine trails</li>
+          <li>Weekend hikes</li>
+        </ul>
       </div>
     </section>
 
-    <section id="features" class="section" aria-labelledby="features-title">
+    <section id="features" class="features" aria-label="Features">
       <div class="wrap">
-        <h2 id="features-title">Features</h2>
-        <ul class="grid">
+
+        <article class="feature">
+          <figure class="feature-media">
+            <div class="phone">
+              <img src="/assets/screens/record.jpg" alt="Teravik recording screen with a live route, distance, ascent and elevation, and a red SOS button" width="720" height="1616" loading="lazy" decoding="async">
+            </div>
+          </figure>
+          <div class="feature-copy">
+            <p class="pill">Offline navigation</p>
+            <h2>Navigate <span class="accent">without signal</span></h2>
+            <p>Download an area once and keep its map, satellite imagery, terrain, peak names and trails on your phone. On the trail, Teravik warns you when you leave the path, reminds you when it is time to turn back and shows the time until sunset.</p>
+            <ul class="chips">
+              <li>Off-trail warning</li>
+              <li>Turn-back reminder</li>
+              <li>One-tap SOS</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="feature feature--flip">
+          <figure class="feature-media">
+            <div class="phone">
+              <img src="/assets/screens/peaks.jpg" alt="Teravik peak finder with summit names, heights and distances drawn over the skyline" width="720" height="1616" loading="lazy" decoding="async">
+            </div>
+          </figure>
+          <div class="feature-copy">
+            <p class="pill">Peak finder</p>
+            <h2>Name every <span class="accent">peak</span> in view</h2>
+            <p>Point your camera at the hills and see the name, height and distance of every summit in view, from Everest to your local fort. Drag the view to line the labels up with the ridges.</p>
+            <ul class="chips">
+              <li>Name, height, distance</li>
+              <li>Works offline</li>
+              <li>Lines up with ridges</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="feature">
+          <figure class="feature-media">
+            <div class="phone">
+              <img src="/assets/screens/flyover.jpg" alt="Teravik 3D flyover of a snow-covered route with distance markers, stats panel and video controls" width="720" height="1616" loading="lazy" decoding="async">
+            </div>
+          </figure>
+          <div class="feature-copy">
+            <p class="pill">3D flyover</p>
+            <h2>Relive every climb <span class="accent">in 3D</span></h2>
+            <p>Turn any hike or trail into a smooth flyover across real 3D terrain and satellite imagery, with your stats on screen. Export it as a 9:16, 1:1 or 16:9 video to share with friends.</p>
+            <ul class="chips">
+              <li>Real 3D terrain</li>
+              <li>Stats on screen</li>
+              <li>9:16, 1:1 or 16:9</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="feature feature--flip">
+          <figure class="feature-media">
+            <div class="phone">
+              <img src="/assets/screens/trail.jpg" alt="Teravik trail details for a route, with distance, ascent, estimated time, elevation profile and offline download" width="720" height="1616" loading="lazy" decoding="async">
+            </div>
+          </figure>
+          <div class="feature-copy">
+            <p class="pill">Trails</p>
+            <h2>Plan your <span class="accent">next trek</span></h2>
+            <p>Search trails, peaks, towns and villages anywhere. Each trail shows its distance, ascent, highest point, estimated time and elevation profile before you set off. Trail data comes from OpenStreetMap.</p>
+            <ul class="chips">
+              <li>Distance and ascent</li>
+              <li>Elevation profile</li>
+              <li>Trails from OpenStreetMap</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="feature">
+          <figure class="feature-media">
+            <div class="phone">
+              <img src="/assets/screens/dial.jpg" alt="Teravik 360 degree peak compass with summit labels around a ring, and the peaks in the direction you face listed below" width="720" height="1616" loading="lazy" decoding="async">
+            </div>
+          </figure>
+          <div class="feature-copy">
+            <p class="pill">360° peak compass</p>
+            <h2>Every summit <span class="accent">around you</span></h2>
+            <p>Lay the phone flat and a 360° peak compass shows every summit around you, with the peaks you are facing listed below.</p>
+            <ul class="chips">
+              <li>Lay the phone flat</li>
+              <li>Peaks you face, listed</li>
+              <li>Every direction</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="feature feature--flip">
+          <figure class="feature-media">
+            <div class="phone">
+              <img src="/assets/screens/hike.jpg" alt="Teravik hike summary with distance, moving time, ascent, descent, highest and lowest points, an elevation chart and a GPX file button" width="720" height="1616" loading="lazy" decoding="async">
+            </div>
+          </figure>
+          <div class="feature-copy">
+            <p class="pill">GPS tracker</p>
+            <h2>Every metre, <span class="accent">recorded</span></h2>
+            <p>Record with the screen off and the phone in your pocket. See distance, ascent, elevation and pace, follow a trail with the distance left to go, and mark waypoints along the way. Every hike is saved as a GPX file you can open in other apps.</p>
+            <ul class="chips">
+              <li>Screen-off recording</li>
+              <li>Auto-pause while you rest</li>
+              <li>Saved as GPX</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="feature">
+          <figure class="feature-media">
+            <div class="phone">
+              <img src="/assets/screens/group.jpg" alt="Teravik group trek screen with a QR code to scan to join, a share link button and a Start trek button" width="720" height="1616" loading="lazy" decoding="async">
+            </div>
+          </figure>
+          <div class="feature-copy">
+            <p class="pill">Group trek</p>
+            <h2>Never lose <span class="accent">your group</span></h2>
+            <p>Create a group and let friends join by scanning a QR code or opening a link. Phones in the group find each other over Bluetooth, so you stay together where there is no signal. Get an alert when someone falls too far behind, and send an SOS to the whole group.</p>
+            <ul class="chips">
+              <li>Join by QR code or link</li>
+              <li>Bluetooth, no signal</li>
+              <li>Alert when someone falls behind</li>
+            </ul>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="section safety" aria-labelledby="safety-title">
+      <div class="wrap">
+        <h2 id="safety-title">Safety on the trail</h2>
+        <ul class="grid grid--four">
           <li class="card">
-            <span class="card-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" focusable="false"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2Z"/><path d="M9 4v14M15 6v14"/></svg>
-            </span>
-            <h3>Offline maps and trails</h3>
-            <p>Download the area you will walk and keep its map and trails on the phone for later. Search trails, peaks and places, with trails from OpenStreetMap.</p>
+            <h3>Before-you-go checks</h3>
+            <p>Before you start, check battery, offline maps and your turn-back time, and set an emergency contact.</p>
           </li>
           <li class="card">
-            <span class="card-icon card-icon--glacier" aria-hidden="true">
-              <svg viewBox="0 0 24 24" focusable="false"><path d="M2 20 9 7l4 6 2-3 7 10H2Z"/></svg>
-            </span>
-            <h3>Peak finder</h3>
-            <p>Point the phone at the hills and see the names of the ridges and summits in view. The overlay lines up with the landscape as you drag it, and you can turn it off.</p>
+            <h3>Off-trail warning</h3>
+            <p>On the trail, Teravik warns you when you leave the path.</p>
           </li>
           <li class="card">
-            <span class="card-icon card-icon--moss" aria-hidden="true">
-              <svg viewBox="0 0 24 24" focusable="false"><circle cx="6" cy="18" r="2"/><circle cx="18" cy="6" r="2"/><path d="M8 18h6a3 3 0 0 0 0-6h-4a3 3 0 0 1 0-6h6"/></svg>
-            </span>
-            <h3>GPS recording and GPX</h3>
-            <p>Record a hike with the screen off. See distance, ascent and pace, and get a warning when you leave the trail. Every hike is saved as a GPX file you can open in other apps.</p>
+            <h3>Turn-back &amp; sunset reminders</h3>
+            <p>Get reminded when it is time to turn back, and see the time until sunset.</p>
           </li>
           <li class="card">
-            <span class="card-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" focusable="false"><path d="M12 3 20 7.5v9L12 21l-8-4.5v-9L12 3Z"/><path d="M12 12l8-4.5M12 12v9M12 12 4 7.5"/></svg>
-            </span>
-            <h3>3D flyover videos</h3>
-            <p>Turn a recorded hike into a smooth flyover over the terrain. Export it as a video or a summary image to your gallery or Photos.</p>
-          </li>
-          <li class="card">
-            <span class="card-icon card-icon--glacier" aria-hidden="true">
-              <svg viewBox="0 0 24 24" focusable="false"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14.2c2.8.3 5 2.6 5 5.8"/></svg>
-            </span>
-            <h3>Group trek, encrypted</h3>
-            <p>Create a group and let friends join with a QR code or a link. Phones find each other over Bluetooth, so the group can stay together without signal. Positions are encrypted with a key only your group has.</p>
-          </li>
-          <li class="card">
-            <span class="card-icon card-icon--moss" aria-hidden="true">
-              <svg viewBox="0 0 24 24" focusable="false"><path d="M12 3 5 6v5c0 4.5 3 8.3 7 10 4-1.7 7-5.5 7-10V6l-7-3Z"/></svg>
-            </span>
-            <h3>Safety</h3>
-            <p>Check your battery and expected return time before you set off, and set an emergency contact. Get a reminder for your turn-back time, and send an SOS to your group.</p>
+            <h3>One-tap SMS location</h3>
+            <p>One tap sends your exact location and elevation by SMS.</p>
           </li>
         </ul>
       </div>
@@ -124,11 +276,19 @@
             <li>No account needed.</li>
             <li>No ads, no advertising ID.</li>
             <li>Your hikes stay on your phone.</li>
-            <li>Optional backup goes to your own Google Drive or iCloud Drive.</li>
+            <li>Location is used only while you use the app or record a hike.</li>
           </ul>
           <p>Anonymous usage and crash statistics help us fix problems. We never send your coordinates, place names or typed text to analytics.</p>
           <p><a href="/privacy/">Read the privacy policy</a></p>
         </div>
+      </div>
+    </section>
+
+    <section class="cta-band" aria-labelledby="cta-title">
+      <div class="wrap cta-band-inner">
+        <h2 id="cta-title">Your next summit is waiting.</h2>
+        <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.bluestreaklabs.teravik">Join the beta on Google Play</a>
+        <p class="cta-note">Free &middot; No account &middot; No ads</p>
       </div>
     </section>
   </main>
@@ -138,11 +298,12 @@
       <p>&copy; 2026 Bluestreak Labs, Pune, India</p>
       <nav aria-label="Footer">
         <ul class="footer-links">
+          <li><a href="#features">Features</a></li>
           <li><a href="/privacy/">Privacy policy</a></li>
           <li><a href="mailto:teravik@bluestreaklabs.com">Contact</a></li>
         </ul>
       </nav>
-      <p>Map data &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a></p>
+      <p class="credits">Map data &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> &middot; Imagery: Esri, Sentinel-2 cloudless by EOX</p>
     </div>
   </footer>
 </body>
