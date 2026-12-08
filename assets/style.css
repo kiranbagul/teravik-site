@@ -886,3 +886,54 @@ p {
   font-size: 1.0625rem;
   line-height: 1.6;
 }
+
+/* Hero differentiators */
+.usps {
+  list-style: none;
+  margin: 1.75rem 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.75rem;
+  max-width: 36rem;
+}
+
+@media (min-width: 36rem) {
+  .usps { grid-template-columns: 1fr 1fr; }
+}
+
+.usp {
+  display: flex;
+  gap: 0.75rem;
+  align-items: flex-start;
+  padding: 0.85rem 0.95rem;
+  border: 1px solid var(--outline, #2E3C4B);
+  border-radius: 14px;
+  background: rgba(18, 26, 35, 0.7);
+}
+
+.usp-icon {
+  flex: none;
+  width: 1.6rem;
+  height: 1.6rem;
+  margin-top: 0.1rem;
+  fill: none;
+  stroke: var(--accent-light);
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.usp-title {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.3;
+  letter-spacing: 0;
+}
+
+.usp p {
+  margin: 0.2rem 0 0;
+  color: var(--muted);
+  font-size: 0.875rem;
+  line-height: 1.45;
+}
