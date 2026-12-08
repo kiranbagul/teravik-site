@@ -877,3 +877,12 @@ p {
     animation: rise 0.9s 0.15s ease-out both;
   }
 }
+
+/* Cloud backup section */
+.backup .section-lead {
+  max-width: 46rem;
+  margin: 0 0 2rem;
+  color: var(--muted, #A9B6C3);
+  font-size: 1.0625rem;
+  line-height: 1.6;
+}
