@@ -10,7 +10,7 @@
   <link rel="canonical" href="https://teravik.kiranbagul.com/">
   <link rel="icon" type="image/png" href="/assets/favicon.png">
   <link rel="apple-touch-icon" href="/assets/icon-512.png">
-  <link rel="stylesheet" href="/assets/style.css?v=202612081549">
+  <link rel="stylesheet" href="/assets/style.css?v=202612081552">
 
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Teravik">
@@ -112,9 +112,21 @@
         </figure>
       </div>
 
-      <svg class="ridges" viewBox="0 0 1440 240" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false">
-        <path class="ridge ridge--back" d="M0 130 L90 96 L170 120 L260 60 L340 104 L420 36 L520 110 L600 78 L700 128 L790 70 L880 118 L960 50 L1060 112 L1150 74 L1250 124 L1340 88 L1440 118 V240 H0 Z"/>
-        <path class="ridge ridge--front" d="M0 190 L110 150 L200 176 L300 118 L390 168 L480 136 L580 186 L680 126 L780 176 L870 144 L980 190 L1080 132 L1180 178 L1280 150 L1380 182 L1440 166 V240 H0 Z"/>
+      <div class="hero-sky" aria-hidden="true"></div>
+      <svg class="ridges" viewBox="0 0 1440 320" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false">
+        <defs>
+          <linearGradient id="rg1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3A4E66"/><stop offset="1" stop-color="#1C2836"/></linearGradient>
+          <linearGradient id="rg2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#22384A"/><stop offset="1" stop-color="#14202B"/></linearGradient>
+          <linearGradient id="rg3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#16242F"/><stop offset="1" stop-color="#0F1820"/></linearGradient>
+          <linearGradient id="glow" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FF8A5B" stop-opacity="0"/><stop offset=".5" stop-color="#FFB08F" stop-opacity=".9"/><stop offset="1" stop-color="#FF8A5B" stop-opacity="0"/></linearGradient>
+        </defs>
+        <path class="ridge ridge--far" fill="url(#rg1)" d="M0 150 L120 112 L210 132 L330 62 L400 96 L470 74 L560 120 L660 90 L760 30 L830 70 L900 58 L1010 112 L1110 80 L1200 104 L1300 54 L1380 92 L1440 78 V320 H0 Z"/>
+        <path class="snow" d="M330 62 L352 74 L340 76 L322 70 Z M760 30 L786 48 L770 50 L762 44 L748 46 Z M1300 54 L1322 66 L1306 70 L1290 62 Z"/>
+        <path class="ridge" fill="url(#rg2)" d="M0 200 L90 170 L190 188 L300 136 L390 176 L500 150 L610 192 L720 140 L800 172 L900 128 L1000 176 L1100 150 L1210 186 L1320 144 L1440 170 V320 H0 Z"/>
+        <path class="trail" d="M560 320 C 610 290, 640 282, 680 262 S 740 230, 770 214 S 830 190, 860 168 S 890 142, 900 128"/>
+        <circle class="summit" cx="900" cy="128" r="4"/>
+        <path class="ridge" fill="url(#rg3)" d="M0 252 L120 226 L240 244 L360 208 L470 240 L590 222 L700 256 L820 226 L940 250 L1060 214 L1180 244 L1300 222 L1440 240 V320 H0 Z"/>
+        <path class="ridge ridge--front" d="M0 292 L160 276 L320 290 L480 270 L640 288 L800 274 L960 292 L1120 272 L1280 288 L1440 278 V320 H0 Z"/>
       </svg>
     </section>
 
